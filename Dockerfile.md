@@ -6,7 +6,7 @@ In this repository you can find a very basic example of a NodeJS backend that is
 
     npm install
     npm run start
-### ## Docker
+### Docker
 However, there is also a Dockerfile included, which allows you to build a Docker image and run it anywhere! To build the Dockerfile into a Docker image, you need to execute the docker build command:
 
     docker build -t simple-nodejs-server .
