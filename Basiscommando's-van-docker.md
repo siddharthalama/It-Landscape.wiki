@@ -1,27 +1,24 @@
 docker run:
 
-Functie: Start een nieuwe container gebaseerd op een opgegeven image.
-Gebruik: docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
-Voorbeeld: docker run -it ubuntu bash
-Dit commando start een nieuwe container gebaseerd op het Ubuntu-image en opent een interactieve bash-shell binnen die container.
-
+Function: Starts a new container based on a specified image.
+Usage: docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
+Example: docker run -it ubuntu bash
+This command starts a new container based on the Ubuntu image and opens an interactive bash shell within that container.
 docker build:
 
-Functie: Bouwt een Docker-image vanuit een Dockerfile.
-Gebruik: docker build [OPTIONS] PATH | URL | -
-Voorbeeld: docker build -t myapp .
-Dit commando bouwt een Docker-image met de tag 'myapp' vanuit de huidige directory waarin de Dockerfile zich bevindt.
-
+Function: Builds a Docker image from a Dockerfile.
+Usage: docker build [OPTIONS] PATH | URL | -
+Example: docker build -t myapp .
+This command builds a Docker image with the tag 'myapp' from the current directory where the Dockerfile is located.
 docker ps:
 
-Functie: Toont informatie over actieve containers.
-Gebruik: docker ps [OPTIONS]
-Voorbeeld: docker ps -a
-Dit commando toont een lijst van alle actieve containers, inclusief hun ID's, namen, statussen en andere details.
-
+Function: Displays information about active containers.
+Usage: docker ps [OPTIONS]
+Example: docker ps -a
+This command lists all active containers, including their IDs, names, statuses, and other details.
 docker images:
 
-Functie: Toont een lijst van alle beschikbare Docker-images op het systeem.
-Gebruik: docker images [OPTIONS] [REPOSITORY[:TAG]]
-Voorbeeld: docker images
-Dit commando toont een lijst van alle geïnstalleerde Docker-images, inclusief hun repository, tag, ID en grootte.
+Function: Displays a list of all available Docker images on the system.
+Usage: docker images [OPTIONS] [REPOSITORY[:TAG]]
+Example: docker images
+This command shows a list of all installed Docker images, including their repository, tag, ID, and size.
