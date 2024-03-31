@@ -1,3 +1,5 @@
+# How to install Docker
+
 Open your web browser and go to the official Docker website at https://www.docker.com/products/docker-desktop/.
 
 On the website, you will see a button labeled "Get Docker Desktop for Mac" or "Get Docker Desktop for Windows". Click on the button corresponding to the operating system you are using.
@@ -18,4 +20,5 @@ If you encounter any issues during the Docker Desktop installation process, here
 1. Docker Forums: https://forums.docker.com/
 1. Docker Support: Contact Docker support directly for assistance.
 1. GitHub Issue Tracker: https://github.com/docker/for-desktop/issues
+
 These resources provide a wealth of information, community support, and troubleshooting guides to help you resolve any installation issues with Docker Desktop.
