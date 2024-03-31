@@ -4,7 +4,7 @@ Function: Starts a new container based on a specified image.
 
 Usage: docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
 
-   Example: docker run -it ubuntu bash
+    Example: docker run -it ubuntu bash
 
 This command starts a new container based on the Ubuntu image and opens an interactive bash shell within that container.
 
@@ -14,7 +14,7 @@ Function: Builds a Docker image from a Dockerfile.
 
 Usage: docker build [OPTIONS] PATH | URL | -
 
-   Example: docker build -t myapp .
+    Example: docker build -t myapp .
 
 This command builds a Docker image with the tag 'myapp' from the current directory where the Dockerfile is located.
 
