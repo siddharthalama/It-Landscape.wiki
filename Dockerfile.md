@@ -5,10 +5,13 @@ Docker Compose
 There is a docker-compose.yml included in the root of the project. This file will start a MongoDB and a NodeJS backend together.
 
 To start up the stack, run the following command:
+
 ´´´
 docker-compose up --build
 ´´´
+
 To stop the stack, run the following command:
+
 ´´´
 docker-compose down
 ´´´
