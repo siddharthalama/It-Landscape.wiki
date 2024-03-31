@@ -12,8 +12,8 @@ Zodra Docker Desktop is gestart, kun je beginnen met het gebruik van Docker op j
 ![docker](https://github.com/siddharthalama/It-Landscape/assets/114867083/ca87e926-ed95-44c9-b76c-d9b66a1d2f40)
 
 ls je problemen ondervindt tijdens het installatieproces van Docker Desktop, zijn hier enkele bronnen waar je hulp kunt vinden:
-officiële website van docker
-Docker Documentatie
-Docker Forums
-Docker Support
+Officiële website van docker, 
+Docker Documentatie, 
+Docker Forums, 
+Docker Support, 
 GitHub Issue Tracker
