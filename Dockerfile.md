@@ -12,5 +12,5 @@ However, there is also a Dockerfile included, which allows you to build a Docker
     docker build -t simple-nodejs-server .
 After building the Docker image, you can start it up by using the following command:
 
-docker run -p 3000:3000 simple-nodejs-server
+    docker run -p 3000:3000 simple-nodejs-server
 When the container is running, you can navigate to http://localhost:3000 to check that the server is running.
