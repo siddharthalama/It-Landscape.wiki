@@ -1,4 +1,4 @@
-###     docker run:
+    docker run:
 
 Function: Starts a new container based on a specified image.
 
