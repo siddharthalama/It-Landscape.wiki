@@ -1,4 +1,4 @@
-# Wat is dockerfile en hoe wordt een Dockerfile gebruikt om Docker-images aan te maken?
+# Wat is Dockerfile en hoe wordt een Dockerfile gebruikt om Docker-images aan te maken?
 Een Dockerfile is een tekstbestand dat instructies bevat voor het bouwen van een Docker-image. Het wordt gebruikt om te specificeren hoe een Docker-image moet worden opgebouwd, inclusief welk basisimage moet worden gebruikt, welke bestanden moeten worden gekopieerd, welke commando's moeten worden uitgevoerd, enzovoort. Met behulp van een Dockerfile kunnen ontwikkelaars herhaalbaar en consistent Docker-images maken voor hun applicaties en services.
 
 ## IT Landscape Docker Compose example
