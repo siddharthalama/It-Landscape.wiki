@@ -1,3 +1,5 @@
+# Wat is Docker?
+
 Docker is een krachtig platform voor het bouwen, delen en uitvoeren van applicaties binnen lichte, draagbare containers. Deze containers bundelen applicaties samen met alle benodigde afhankelijkheden, waardoor ze gemakkelijk over verschillende omgevingen kunnen worden uitgevoerd, van een ontwikkelingslaptop tot een productieserver. Laten we eens kijken naar enkele belangrijke aspecten van Docker:
 
 ## Wat is Docker en waarom wordt het gebruikt?
