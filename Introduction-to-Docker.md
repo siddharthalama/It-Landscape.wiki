@@ -1,0 +1,2 @@
+# What is Docker?
+Docker is a powerful platform for building, sharing, and running applications within lightweight, portable containers. These containers package applications along with all their necessary dependencies, making them easily runnable across different environments, from a developer's laptop to a production server.
