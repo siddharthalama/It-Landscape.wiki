@@ -1,5 +1,6 @@
-# Wat is Dockerfile en hoe wordt een Dockerfile gebruikt om Docker-images aan te maken?
-Een Dockerfile is een tekstbestand dat instructies bevat voor het bouwen van een Docker-image. Het wordt gebruikt om te specificeren hoe een Docker-image moet worden opgebouwd, inclusief welk basisimage moet worden gebruikt, welke bestanden moeten worden gekopieerd, welke commando's moeten worden uitgevoerd, enzovoort. Met behulp van een Dockerfile kunnen ontwikkelaars herhaalbaar en consistent Docker-images maken voor hun applicaties en services.
+# What is a Dockerfile and how is it used to create Docker images?
+
+A Dockerfile is a text file that contains instructions for building a Docker image. It is used to specify how a Docker image should be constructed, including which base image to use, which files to copy, which commands to run, and so on. Using a Dockerfile, developers can create Docker images for their applications and services in a repeatable and consistent manner.
 
 ## IT Landscape Docker example
 In this repository you can find a very basic example of a NodeJS backend that is listening to port 3000 using Express. You can start up the backend by installing the dependencies and running the `npm start` script:
