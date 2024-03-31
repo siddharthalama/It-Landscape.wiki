@@ -15,6 +15,6 @@ To start up the stack, run the following command:
 
 To stop the stack, run the following command:
 
-´´´
-docker-compose down
-´´´
+
+    docker-compose down     
+
