@@ -10,4 +10,4 @@ Docker is widely used for its ability to accelerate the development process, imp
 1. Images: Packages containing all the necessary files and configurations to run containers; act as templates.
 1. Dockerfile: Text files with instructions to build Docker images, including software installations and configurations.
 1. Docker Hub: Cloud-based registry for sharing and discovering Docker images, both public and private.
-1. These concepts form the foundation of Docker and enable developers to efficiently develop, share, and deploy applications using containers.
+These concepts form the foundation of Docker and enable developers to efficiently develop, share, and deploy applications using containers.
