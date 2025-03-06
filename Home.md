@@ -4,4 +4,3 @@ This wiki serves as a central hub for documenting tasks and activities related t
 
 I'll do my best to add my tasks and keep things updated as needed.
 
-Happy documenting!
