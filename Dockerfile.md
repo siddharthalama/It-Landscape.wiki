@@ -1,5 +1,5 @@
 # What is a Dockerfile and how is it used to create Docker images?
-1
+
 A Dockerfile is a text file that contains instructions for building a Docker image. It is used to specify how a Docker image should be constructed, including which base image to use, which files to copy, which commands to run, and so on. Using a Dockerfile, developers can create Docker images for their applications and services in a repeatable and consistent manner.
 
 ## IT Landscape Docker example
